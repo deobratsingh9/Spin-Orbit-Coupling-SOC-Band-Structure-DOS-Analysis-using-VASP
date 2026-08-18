@@ -1,0 +1,41 @@
+NiO GGA+U SOC
+ SYSTEM    = NiO
+    
+Electronic minimization
+  ENCUT     = 450
+  EDIFF     = 1E-7
+  LORBIT    = 11
+  LREAL     = .False.
+  ISTART    = 0
+  ISYM      = -1
+  NELMIN    = 6
+  LSORBIT   = .True.
+  LWAVE     = .True.
+  LCHARG    = .True.
+  NEDOS     = 3501
+  LORBIT    = 11   
+DOS
+  ISMEAR    = 0
+     
+Magnetism
+  ISPIN     = 2
+  MAGMOM    = 0 0 2 0 0 -2 6*0
+  SAXIS     = 2 2 2
+     
+Orbital Moment
+  LORBMOM   = .True. 
+     
+Mixer
+  AMIX      = 0.2
+  BMIX      = 0.00001
+  AMIX_MAG  = 0.8
+  BMIX_MAG  = 0.00001
+    
+GGA+U
+  LDAU      = .TRUE.
+  LDAUTYPE  = 2
+  LDAUL     = 2 -1
+  LDAUU     = 5.00 0.00
+  LDAUJ     = 0.00 0.00
+  LDAUPRINT = 1
+  LMAXMIX   = 4 
